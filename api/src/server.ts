@@ -58,6 +58,10 @@ app.get('/health', (_req, res) => {
   res.json({ ok: true, browserApp, platform: process.platform });
 });
 
+app.get('/apps', (_req, res) => {
+  res.json({ apps: Object.keys(APP_URLS) });
+});
+
 app.get('/open', async (req, res) => {
   try {
     const appId = String(req.query.app ?? '').toLowerCase();
