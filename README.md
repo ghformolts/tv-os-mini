@@ -136,4 +136,24 @@ If Pages setup via CLI fails, use GitHub web UI:
 ```bash
 npm run lint
 npm run build
+npm run smoke
+```
+
+## Production Run (Mac mini TV mode)
+
+```bash
+cd /Users/molty/.openclaw/workspace/tv-os-mini
+npm install
+npm run build
+npm run start:api
+# in another terminal
+npm run start:kiosk
+```
+
+Optional remote commands while TV mode is running:
+
+```bash
+npm run command -- "open netflix"
+npm run command -- "search youtube interstellar trailer"
+npm run command -- "playpause"
 ```
